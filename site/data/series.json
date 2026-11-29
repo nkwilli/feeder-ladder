@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:28:49+00:00",
+ "updated": "2026-11-29T17:52:59+00:00",
  "f1": {
   "results": [
    {
@@ -4351,40 +4351,40 @@
   "status": "ok",
   "source": "Blacktop Data (ocblacktop.com)",
   "season": "2026",
-  "round": "12",
+  "round": "13",
   "drivers": [
    {
     "pos": "1",
+    "name": "Alexander Dunne",
+    "points": "219",
+    "wins": "2",
+    "team": "Rodin Motorsport"
+   },
+   {
+    "pos": "2",
+    "name": "Nikola Tsolov",
+    "points": "213",
+    "wins": "6",
+    "team": "Campos Racing"
+   },
+   {
+    "pos": "3",
     "name": "Rafael Camara",
     "points": "207",
     "wins": "0",
     "team": ""
    },
    {
-    "pos": "2",
-    "name": "Nikola Tsolov",
-    "points": "205",
-    "wins": "6",
-    "team": "Campos Racing"
-   },
-   {
-    "pos": "3",
-    "name": "Alexander Dunne",
-    "points": "193",
-    "wins": "1",
-    "team": "Rodin Motorsport"
-   },
-   {
     "pos": "4",
     "name": "Gabriele Mini",
-    "points": "165",
+    "points": "175",
     "wins": "2",
     "team": "MP Motorsport"
    },
    {
     "pos": "5",
     "name": "Noel Leon",
-    "points": "139",
+    "points": "157",
     "wins": "3",
     "team": "Campos Racing"
    },
@@ -4405,51 +4405,51 @@
    {
     "pos": "8",
     "name": "Joshua D\u00fcrksen",
-    "points": "98",
+    "points": "100",
     "wins": "4",
     "team": "Invicta Racing"
    },
    {
     "pos": "9",
-    "name": "Kush Maini",
-    "points": "90",
-    "wins": "1",
-    "team": "ART Grand Prix"
-   },
-   {
-    "pos": "10",
     "name": "Laurens van Hoepen",
-    "points": "90",
+    "points": "96",
     "wins": "0",
     "team": "TRIDENT"
    },
    {
+    "pos": "10",
+    "name": "Kush Maini",
+    "points": "94",
+    "wins": "1",
+    "team": "ART Grand Prix"
+   },
+   {
     "pos": "11",
+    "name": "Ritomo Miyata",
+    "points": "82",
+    "wins": "1",
+    "team": "Hitech"
+   },
+   {
+    "pos": "12",
     "name": "Tasanapol Inthraphuvasak",
     "points": "71",
     "wins": "0",
     "team": "ART Grand Prix"
    },
    {
-    "pos": "12",
-    "name": "Ritomo Miyata",
-    "points": "70",
-    "wins": "1",
-    "team": "Hitech"
+    "pos": "13",
+    "name": "Oliver Goethe",
+    "points": "55",
+    "wins": "0",
+    "team": "MP Motorsport"
    },
    {
-    "pos": "13",
+    "pos": "14",
     "name": "Rafael Villagomez",
     "points": "43",
     "wins": "0",
     "team": "Van Amersfoort Racing"
-   },
-   {
-    "pos": "14",
-    "name": "Oliver Goethe",
-    "points": "40",
-    "wins": "0",
-    "team": "MP Motorsport"
    },
    {
     "pos": "15",
@@ -4468,7 +4468,7 @@
    {
     "pos": "17",
     "name": "Sebastian Montoya",
-    "points": "30",
+    "points": "31",
     "wins": "0",
     "team": "DAMS Lucas Oil"
    },
@@ -4516,17 +4516,17 @@
    },
    {
     "pos": "24",
+    "name": "Ugo Ugochukwu",
+    "points": "2",
+    "wins": "0",
+    "team": "Van Amersfoort Racing"
+   },
+   {
+    "pos": "25",
     "name": "Nicola Lacorte",
     "points": "0",
     "wins": "0",
     "team": "PREMA Racing"
-   },
-   {
-    "pos": "25",
-    "name": "Ugo Ugochukwu",
-    "points": "0",
-    "wins": "0",
-    "team": "Van Amersfoort Racing"
    },
    {
     "pos": "26",
@@ -4534,61 +4534,68 @@
     "points": "0",
     "wins": "0",
     "team": "AIX Racing"
+   },
+   {
+    "pos": "27",
+    "name": "Freddie Slater",
+    "points": "0",
+    "wins": "0",
+    "team": "Invicta Racing"
    }
   ],
   "teams": [
    {
     "pos": "1",
     "name": "Campos Racing",
-    "points": "344",
+    "points": "370",
     "wins": "9"
    },
    {
     "pos": "2",
     "name": "Rodin Motorsport",
-    "points": "311",
-    "wins": "3"
+    "points": "337",
+    "wins": "4"
    },
    {
     "pos": "3",
     "name": "Invicta Racing",
-    "points": "305",
+    "points": "307",
     "wins": "7"
    },
    {
     "pos": "4",
     "name": "MP Motorsport",
-    "points": "205",
+    "points": "230",
     "wins": "2"
    },
    {
     "pos": "5",
     "name": "DAMS Lucas Oil",
-    "points": "173",
+    "points": "174",
     "wins": "2"
    },
    {
     "pos": "6",
     "name": "ART Grand Prix",
-    "points": "161",
+    "points": "165",
     "wins": "1"
    },
    {
     "pos": "7",
     "name": "TRIDENT",
-    "points": "128",
+    "points": "134",
     "wins": "1"
    },
    {
     "pos": "8",
     "name": "Hitech",
-    "points": "96",
+    "points": "108",
     "wins": "1"
    },
    {
     "pos": "9",
     "name": "Van Amersfoort Racing",
-    "points": "60",
+    "points": "62",
     "wins": "0"
    },
    {
@@ -4605,12 +4612,6 @@
    }
   ],
   "sessions": [
-   {
-    "event": "Lusail (Round 13)",
-    "session": "Feature Race",
-    "start": "2026-11-29T12:00:00Z",
-    "place": "Lusail International Circuit"
-   },
    {
     "event": "Yas Island (Round 14)",
     "session": "Practice",
@@ -4637,6 +4638,168 @@
    }
   ],
   "results": [
+   {
+    "round": "13",
+    "event": "Lusail \u2013 Feature Race",
+    "date": "2026-11-29",
+    "place": "Lusail International Circuit",
+    "classification": [
+     {
+      "pos": "1",
+      "name": "Alexander Dunne",
+      "team": "Rodin Motorsport",
+      "time": "1:27:37.200",
+      "points": "26"
+     },
+     {
+      "pos": "2",
+      "name": "Noel Leon",
+      "team": "Campos Racing",
+      "time": "+3.321s",
+      "points": "18"
+     },
+     {
+      "pos": "3",
+      "name": "Oliver Goethe",
+      "team": "MP Motorsport",
+      "time": "+3.888s",
+      "points": "15"
+     },
+     {
+      "pos": "4",
+      "name": "Ritomo Miyata",
+      "team": "Hitech",
+      "time": "+12.298s",
+      "points": "12"
+     },
+     {
+      "pos": "5",
+      "name": "Gabriele Mini",
+      "team": "MP Motorsport",
+      "time": "+14.071s",
+      "points": "10"
+     },
+     {
+      "pos": "6",
+      "name": "Nikola Tsolov",
+      "team": "Campos Racing",
+      "time": "+17.243s",
+      "points": "8"
+     },
+     {
+      "pos": "7",
+      "name": "Laurens van Hoepen",
+      "team": "TRIDENT",
+      "time": "+18.638s",
+      "points": "6"
+     },
+     {
+      "pos": "8",
+      "name": "Kush Maini",
+      "team": "ART Grand Prix",
+      "time": "+21.380s",
+      "points": "4"
+     },
+     {
+      "pos": "9",
+      "name": "Joshua D\u00fcrksen",
+      "team": "Invicta Racing",
+      "time": "+23.673s",
+      "points": "2"
+     },
+     {
+      "pos": "10",
+      "name": "Sebastian Montoya",
+      "team": "DAMS Lucas Oil",
+      "time": "+26.138s",
+      "points": "1"
+     },
+     {
+      "pos": "11",
+      "name": "Freddie Slater",
+      "team": "Invicta Racing",
+      "time": "+27.295s",
+      "points": "0"
+     },
+     {
+      "pos": "12",
+      "name": "Ugo Ugochukwu",
+      "team": "Van Amersfoort Racing",
+      "time": "+27.617s",
+      "points": "2"
+     },
+     {
+      "pos": "13",
+      "name": "Martinius Stenshorne",
+      "team": "Rodin Motorsport",
+      "time": "+29.331s",
+      "points": "0"
+     },
+     {
+      "pos": "14",
+      "name": "Nicola Lacorte",
+      "team": "PREMA Racing",
+      "time": "+36.295s",
+      "points": "0"
+     },
+     {
+      "pos": "15",
+      "name": "Roman Bilinski",
+      "team": "Hitech",
+      "time": "+36.967s",
+      "points": "0"
+     },
+     {
+      "pos": "16",
+      "name": "Emerson Fittipaldi",
+      "team": "AIX Racing",
+      "time": "+38.302s",
+      "points": "0"
+     },
+     {
+      "pos": "17",
+      "name": "John Bennett",
+      "team": "TRIDENT",
+      "time": "+39.251s",
+      "points": "0"
+     },
+     {
+      "pos": "18",
+      "name": "Dino Beganovic",
+      "team": "DAMS Lucas Oil",
+      "time": "+40.026s",
+      "points": "0"
+     },
+     {
+      "pos": "19",
+      "name": "Tasanapol Inthraphuvasak",
+      "team": "ART Grand Prix",
+      "time": "+44.937s",
+      "points": "0"
+     },
+     {
+      "pos": "20",
+      "name": "Mari Boya",
+      "team": "PREMA Racing",
+      "time": "+51.532s",
+      "points": "0"
+     },
+     {
+      "pos": "21",
+      "name": "Nicolas Pino",
+      "team": "AIX Racing",
+      "time": "DNF",
+      "points": "0"
+     },
+     {
+      "pos": "22",
+      "name": "Rafael Villagomez",
+      "team": "Van Amersfoort Racing",
+      "time": "DNF",
+      "points": "0"
+     }
+    ]
+   },
    {
     "round": "13",
     "event": "Lusail \u2013 Sprint Race",
