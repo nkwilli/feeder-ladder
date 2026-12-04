@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:18:02+00:00",
+ "updated": "2026-12-04T14:52:19+00:00",
  "f1": {
   "results": [
    {
@@ -4774,18 +4774,6 @@
    }
   ],
   "sessions": [
-   {
-    "event": "Yas Island (Round 14)",
-    "session": "Practice",
-    "start": "2026-12-04T07:05:00Z",
-    "place": "Yas Marina Circuit"
-   },
-   {
-    "event": "Yas Island (Round 14)",
-    "session": "Qualifying",
-    "start": "2026-12-04T11:00:00Z",
-    "place": "Yas Marina Circuit"
-   },
    {
     "event": "Yas Island (Round 14)",
     "session": "Sprint Race",
