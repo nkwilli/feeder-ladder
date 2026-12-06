@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:00:09+00:00",
+ "updated": "2026-12-06T00:06:34+00:00",
  "f1": {
   "results": [
    {
@@ -3570,7 +3570,7 @@
   "status": "ok",
   "source": "Jolpica (api.jolpi.ca)",
   "season": "2026",
-  "round": "22",
+  "round": "23",
   "drivers": [
    {
     "pos": "1",
@@ -4518,14 +4518,14 @@
    {
     "pos": "1",
     "name": "Alexander Dunne",
-    "points": "222",
+    "points": "223",
     "wins": "2",
     "team": "Rodin Motorsport"
    },
    {
     "pos": "2",
     "name": "Nikola Tsolov",
-    "points": "219",
+    "points": "220",
     "wins": "6",
     "team": "Campos Racing"
    },
@@ -4546,7 +4546,7 @@
    {
     "pos": "5",
     "name": "Noel Leon",
-    "points": "163",
+    "points": "160",
     "wins": "3",
     "team": "Campos Racing"
    },
@@ -4567,7 +4567,7 @@
    {
     "pos": "8",
     "name": "Joshua D\u00fcrksen",
-    "points": "104",
+    "points": "105",
     "wins": "4",
     "team": "Invicta Racing"
    },
@@ -4716,19 +4716,19 @@
    {
     "pos": "1",
     "name": "Campos Racing",
-    "points": "382",
+    "points": "380",
     "wins": "9"
    },
    {
     "pos": "2",
     "name": "Rodin Motorsport",
-    "points": "340",
+    "points": "341",
     "wins": "4"
    },
    {
     "pos": "3",
     "name": "Invicta Racing",
-    "points": "313",
+    "points": "314",
     "wins": "7"
    },
    {
