@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:35:56+00:00",
+ "updated": "2026-12-06T17:53:01+00:00",
  "f1": {
   "results": [
    {
@@ -4513,13 +4513,13 @@
   "status": "ok",
   "source": "Blacktop Data (ocblacktop.com)",
   "season": "2026",
-  "round": "13",
+  "round": "14",
   "drivers": [
    {
     "pos": "1",
     "name": "Alexander Dunne",
-    "points": "223",
-    "wins": "2",
+    "points": "242",
+    "wins": "3",
     "team": "Rodin Motorsport"
    },
    {
@@ -4546,14 +4546,14 @@
    {
     "pos": "5",
     "name": "Noel Leon",
-    "points": "160",
+    "points": "168",
     "wins": "3",
     "team": "Campos Racing"
    },
    {
     "pos": "6",
     "name": "Dino Beganovic",
-    "points": "147",
+    "points": "161",
     "wins": "3",
     "team": "DAMS Lucas Oil"
    },
@@ -4566,17 +4566,17 @@
    },
    {
     "pos": "8",
+    "name": "Laurens van Hoepen",
+    "points": "106",
+    "wins": "0",
+    "team": "TRIDENT"
+   },
+   {
+    "pos": "9",
     "name": "Joshua D\u00fcrksen",
     "points": "105",
     "wins": "4",
     "team": "Invicta Racing"
-   },
-   {
-    "pos": "9",
-    "name": "Laurens van Hoepen",
-    "points": "96",
-    "wins": "0",
-    "team": "TRIDENT"
    },
    {
     "pos": "10",
@@ -4588,14 +4588,14 @@
    {
     "pos": "11",
     "name": "Ritomo Miyata",
-    "points": "82",
+    "points": "86",
     "wins": "1",
     "team": "Hitech"
    },
    {
     "pos": "12",
     "name": "Tasanapol Inthraphuvasak",
-    "points": "71",
+    "points": "77",
     "wins": "0",
     "team": "ART Grand Prix"
    },
@@ -4608,17 +4608,17 @@
    },
    {
     "pos": "14",
-    "name": "Rafael Villagomez",
-    "points": "43",
-    "wins": "0",
-    "team": "Van Amersfoort Racing"
+    "name": "John Bennett",
+    "points": "50",
+    "wins": "1",
+    "team": "TRIDENT"
    },
    {
     "pos": "15",
-    "name": "John Bennett",
-    "points": "38",
-    "wins": "1",
-    "team": "TRIDENT"
+    "name": "Rafael Villagomez",
+    "points": "44",
+    "wins": "0",
+    "team": "Van Amersfoort Racing"
    },
    {
     "pos": "16",
@@ -4630,7 +4630,7 @@
    {
     "pos": "17",
     "name": "Sebastian Montoya",
-    "points": "31",
+    "points": "34",
     "wins": "0",
     "team": "DAMS Lucas Oil"
    },
@@ -4672,7 +4672,7 @@
    {
     "pos": "23",
     "name": "Freddie Slater",
-    "points": "2",
+    "points": "7",
     "wins": "0",
     "team": "Invicta Racing"
    },
@@ -4716,19 +4716,19 @@
    {
     "pos": "1",
     "name": "Campos Racing",
-    "points": "380",
+    "points": "388",
     "wins": "9"
    },
    {
     "pos": "2",
     "name": "Rodin Motorsport",
-    "points": "341",
-    "wins": "4"
+    "points": "360",
+    "wins": "5"
    },
    {
     "pos": "3",
     "name": "Invicta Racing",
-    "points": "314",
+    "points": "319",
     "wins": "7"
    },
    {
@@ -4740,31 +4740,31 @@
    {
     "pos": "5",
     "name": "DAMS Lucas Oil",
-    "points": "184",
+    "points": "201",
     "wins": "3"
    },
    {
     "pos": "6",
     "name": "ART Grand Prix",
-    "points": "165",
+    "points": "171",
     "wins": "1"
    },
    {
     "pos": "7",
     "name": "TRIDENT",
-    "points": "134",
+    "points": "156",
     "wins": "1"
    },
    {
     "pos": "8",
     "name": "Hitech",
-    "points": "108",
+    "points": "112",
     "wins": "1"
    },
    {
     "pos": "9",
     "name": "Van Amersfoort Racing",
-    "points": "62",
+    "points": "63",
     "wins": "0"
    },
    {
@@ -4780,15 +4780,170 @@
     "wins": "0"
    }
   ],
-  "sessions": [
-   {
-    "event": "Yas Island (Round 14)",
-    "session": "Feature Race",
-    "start": "2026-12-06T09:15:00Z",
-    "place": "Yas Marina Circuit"
-   }
-  ],
+  "sessions": [],
   "results": [
+   {
+    "round": "14",
+    "event": "Yas Island \u2013 Feature Race",
+    "date": "2026-12-06",
+    "place": "Yas Marina Circuit",
+    "classification": [
+     {
+      "pos": "1",
+      "name": "Alexander Dunne",
+      "team": "Rodin Motorsport",
+      "time": "1:11:24.054",
+      "points": "19"
+     },
+     {
+      "pos": "2",
+      "name": "Dino Beganovic",
+      "team": "DAMS Lucas Oil",
+      "time": "+0.570s",
+      "points": "14"
+     },
+     {
+      "pos": "3",
+      "name": "John Bennett",
+      "team": "TRIDENT",
+      "time": "+1.688s",
+      "points": "12"
+     },
+     {
+      "pos": "4",
+      "name": "Laurens van Hoepen",
+      "team": "TRIDENT",
+      "time": "+5.306s",
+      "points": "10"
+     },
+     {
+      "pos": "5",
+      "name": "Noel Leon",
+      "team": "Campos Racing",
+      "time": "+6.550s",
+      "points": "8"
+     },
+     {
+      "pos": "6",
+      "name": "Tasanapol Inthraphuvasak",
+      "team": "ART Grand Prix",
+      "time": "+11.265s",
+      "points": "6"
+     },
+     {
+      "pos": "7",
+      "name": "Ritomo Miyata",
+      "team": "Hitech",
+      "time": "+14.641s",
+      "points": "4"
+     },
+     {
+      "pos": "8",
+      "name": "Sebastian Montoya",
+      "team": "DAMS Lucas Oil",
+      "time": "+16.707s",
+      "points": "3"
+     },
+     {
+      "pos": "9",
+      "name": "Freddie Slater",
+      "team": "Invicta Racing",
+      "time": "+17.273s",
+      "points": "5"
+     },
+     {
+      "pos": "10",
+      "name": "Rafael Villagomez",
+      "team": "Van Amersfoort Racing",
+      "time": "+17.800s",
+      "points": "1"
+     },
+     {
+      "pos": "11",
+      "name": "Martinius Stenshorne",
+      "team": "Rodin Motorsport",
+      "time": "+21.119s",
+      "points": "0"
+     },
+     {
+      "pos": "12",
+      "name": "Joshua D\u00fcrksen",
+      "team": "Invicta Racing",
+      "time": "+25.382s",
+      "points": "0"
+     },
+     {
+      "pos": "13",
+      "name": "Gabriele Mini",
+      "team": "MP Motorsport",
+      "time": "+27.061s",
+      "points": "0"
+     },
+     {
+      "pos": "14",
+      "name": "Nicola Lacorte",
+      "team": "PREMA Racing",
+      "time": "+35.602s",
+      "points": "0"
+     },
+     {
+      "pos": "15",
+      "name": "Emerson Fittipaldi",
+      "team": "AIX Racing",
+      "time": "+40.952s",
+      "points": "0"
+     },
+     {
+      "pos": "16",
+      "name": "Nicolas Pino",
+      "team": "AIX Racing",
+      "time": "+42.244s",
+      "points": "0"
+     },
+     {
+      "pos": "17",
+      "name": "Roman Bilinski",
+      "team": "Hitech",
+      "time": "+59.905s",
+      "points": "0"
+     },
+     {
+      "pos": "18",
+      "name": "Tuukka Taponen",
+      "team": "ART Grand Prix",
+      "time": "DNF",
+      "points": "0"
+     },
+     {
+      "pos": "19",
+      "name": "Oliver Goethe",
+      "team": "MP Motorsport",
+      "time": "DNF",
+      "points": "0"
+     },
+     {
+      "pos": "20",
+      "name": "Nikola Tsolov",
+      "team": "Campos Racing",
+      "time": "DNF",
+      "points": "0"
+     },
+     {
+      "pos": "21",
+      "name": "Mari Boya",
+      "team": "PREMA Racing",
+      "time": "DNF",
+      "points": "0"
+     },
+     {
+      "pos": "22",
+      "name": "Ugo Ugochukwu",
+      "team": "Van Amersfoort Racing",
+      "time": "DSQ",
+      "points": "0"
+     }
+    ]
+   },
    {
     "round": "14",
     "event": "Yas Island \u2013 Sprint Race",
