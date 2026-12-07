@@ -1,7 +1,169 @@
 {
- "updated": "2026-12-06T17:53:01+00:00",
+ "updated": "2026-12-07T00:14:07+00:00",
  "f1": {
   "results": [
+   {
+    "round": "23",
+    "event": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "place": "Abu Dhabi",
+    "classification": [
+     {
+      "pos": "1",
+      "name": "Max Verstappen",
+      "team": "Red Bull",
+      "time": "1:27:36.635",
+      "points": "25"
+     },
+     {
+      "pos": "2",
+      "name": "Oscar Piastri",
+      "team": "McLaren",
+      "time": "+1.672",
+      "points": "18"
+     },
+     {
+      "pos": "3",
+      "name": "Andrea Kimi Antonelli",
+      "team": "Mercedes",
+      "time": "+2.315",
+      "points": "15"
+     },
+     {
+      "pos": "4",
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "time": "+8.790",
+      "points": "12"
+     },
+     {
+      "pos": "5",
+      "name": "George Russell",
+      "team": "Mercedes",
+      "time": "+9.533",
+      "points": "10"
+     },
+     {
+      "pos": "6",
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "time": "+15.802",
+      "points": "8"
+     },
+     {
+      "pos": "7",
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "time": "+17.050",
+      "points": "6"
+     },
+     {
+      "pos": "8",
+      "name": "Isack Hadjar",
+      "team": "Red Bull",
+      "time": "+23.772",
+      "points": "4"
+     },
+     {
+      "pos": "9",
+      "name": "Pierre Gasly",
+      "team": "Alpine F1 Team",
+      "time": "+1:14.443",
+      "points": "2"
+     },
+     {
+      "pos": "10",
+      "name": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "time": "+1:23.174",
+      "points": "1"
+     },
+     {
+      "pos": "11",
+      "name": "Franco Colapinto",
+      "team": "Alpine F1 Team",
+      "time": "+1:25.366",
+      "points": "0"
+     },
+     {
+      "pos": "12",
+      "name": "Nico H\u00fclkenberg",
+      "team": "Audi",
+      "time": "+1:26.310",
+      "points": "0"
+     },
+     {
+      "pos": "13",
+      "name": "Liam Lawson",
+      "team": "RB F1 Team",
+      "time": "+1:26.852",
+      "points": "0"
+     },
+     {
+      "pos": "14",
+      "name": "Carlos Sainz",
+      "team": "Williams",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "15",
+      "name": "Rafael Camara",
+      "team": "Haas F1 Team",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "16",
+      "name": "Fernando Alonso",
+      "team": "Aston Martin",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "17",
+      "name": "Alexander Albon",
+      "team": "Williams",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "18",
+      "name": "Lance Stroll",
+      "team": "Aston Martin",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "19",
+      "name": "Sergio P\u00e9rez",
+      "team": "Cadillac F1 Team",
+      "time": "Lapped",
+      "points": "0"
+     },
+     {
+      "pos": "R",
+      "name": "Gabriel Bortoleto",
+      "team": "Audi",
+      "time": "Retired",
+      "points": "0"
+     },
+     {
+      "pos": "R",
+      "name": "Valtteri Bottas",
+      "team": "Cadillac F1 Team",
+      "time": "Retired",
+      "points": "0"
+     },
+     {
+      "pos": "R",
+      "name": "Arvid Lindblad",
+      "team": "RB F1 Team",
+      "time": "Retired",
+      "points": "0"
+     }
+    ]
+   },
    {
     "round": "22",
     "event": "Qatar Grand Prix",
@@ -3576,56 +3738,56 @@
     "pos": "1",
     "name": "Andrea Kimi Antonelli",
     "team": "Mercedes",
-    "points": "427",
+    "points": "442",
     "wins": "10"
    },
    {
     "pos": "2",
     "name": "Max Verstappen",
     "team": "Red Bull",
-    "points": "316",
-    "wins": "4"
+    "points": "341",
+    "wins": "5"
    },
    {
     "pos": "3",
     "name": "George Russell",
     "team": "Mercedes",
-    "points": "282",
+    "points": "292",
     "wins": "3"
    },
    {
     "pos": "4",
-    "name": "Lewis Hamilton",
-    "team": "Ferrari",
-    "points": "275",
-    "wins": "1"
+    "name": "Lando Norris",
+    "team": "McLaren",
+    "points": "286",
+    "wins": "3"
    },
    {
     "pos": "5",
-    "name": "Lando Norris",
-    "team": "McLaren",
-    "points": "274",
-    "wins": "3"
+    "name": "Lewis Hamilton",
+    "team": "Ferrari",
+    "points": "283",
+    "wins": "1"
    },
    {
     "pos": "6",
     "name": "Charles Leclerc",
     "team": "Ferrari",
-    "points": "256",
+    "points": "262",
     "wins": "1"
    },
    {
     "pos": "7",
     "name": "Oscar Piastri",
     "team": "McLaren",
-    "points": "182",
+    "points": "200",
     "wins": "0"
    },
    {
     "pos": "8",
     "name": "Isack Hadjar",
     "team": "Red Bull",
-    "points": "126",
+    "points": "130",
     "wins": "0"
    },
    {
@@ -3639,7 +3801,7 @@
     "pos": "10",
     "name": "Pierre Gasly",
     "team": "Alpine F1 Team",
-    "points": "52",
+    "points": "54",
     "wins": "0"
    },
    {
@@ -3660,7 +3822,7 @@
     "pos": "13",
     "name": "Oliver Bearman",
     "team": "Haas F1 Team",
-    "points": "23",
+    "points": "24",
     "wins": "0"
    },
    {
@@ -3752,26 +3914,26 @@
    {
     "pos": "1",
     "name": "Mercedes",
-    "points": "709",
+    "points": "734",
     "wins": "13"
    },
    {
     "pos": "2",
     "name": "Ferrari",
-    "points": "531",
+    "points": "545",
     "wins": "2"
    },
    {
     "pos": "3",
-    "name": "Red Bull",
-    "points": "456",
-    "wins": "4"
+    "name": "McLaren",
+    "points": "486",
+    "wins": "3"
    },
    {
     "pos": "4",
-    "name": "McLaren",
-    "points": "456",
-    "wins": "3"
+    "name": "Red Bull",
+    "points": "485",
+    "wins": "5"
    },
    {
     "pos": "5",
@@ -3782,13 +3944,13 @@
    {
     "pos": "6",
     "name": "Alpine F1 Team",
-    "points": "87",
+    "points": "89",
     "wins": "0"
    },
    {
     "pos": "7",
     "name": "Haas F1 Team",
-    "points": "31",
+    "points": "32",
     "wins": "0"
    },
    {
