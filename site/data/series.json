@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:55:30+00:00",
+ "updated": "2026-12-14T19:18:13+00:00",
  "f1": {
   "results": [
    {
@@ -4695,8 +4695,8 @@
     "pos": "3",
     "name": "Rafael Camara",
     "points": "207",
-    "wins": "0",
-    "team": ""
+    "wins": "3",
+    "team": "Invicta Racing"
    },
    {
     "pos": "4",
@@ -5600,7 +5600,7 @@
     "classification": [
      {
       "pos": "1",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "59:57.958",
       "points": "25"
@@ -5860,7 +5860,7 @@
      },
      {
       "pos": "15",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+26.204s",
       "points": "0"
@@ -5945,7 +5945,7 @@
      },
      {
       "pos": "4",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+7.669s",
       "points": "12"
@@ -6149,7 +6149,7 @@
      },
      {
       "pos": "10",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+35.386s",
       "points": "1"
@@ -6276,7 +6276,7 @@
      },
      {
       "pos": "6",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+6.551s",
       "points": "3"
@@ -6403,7 +6403,7 @@
      },
      {
       "pos": "2",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+0.424s",
       "points": "21"
@@ -6705,7 +6705,7 @@
      },
      {
       "pos": "22",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "DNF",
       "points": "0"
@@ -6734,7 +6734,7 @@
      },
      {
       "pos": "3",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+1.376s",
       "points": "15"
@@ -6903,7 +6903,7 @@
      },
      {
       "pos": "4",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+7.021s",
       "points": "5"
@@ -7044,7 +7044,7 @@
     "classification": [
      {
       "pos": "1",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "1:11:20.230",
       "points": "28"
@@ -7241,7 +7241,7 @@
      },
      {
       "pos": "6",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+4.054s",
       "points": "3"
@@ -7396,7 +7396,7 @@
      },
      {
       "pos": "5",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+9.032s",
       "points": "12"
@@ -7593,7 +7593,7 @@
      },
      {
       "pos": "10",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+12.559s",
       "points": "0"
@@ -7713,7 +7713,7 @@
      },
      {
       "pos": "4",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+14.903s",
       "points": "12"
@@ -7910,7 +7910,7 @@
      },
      {
       "pos": "9",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+9.908s",
       "points": "1"
@@ -8016,7 +8016,7 @@
     "classification": [
      {
       "pos": "1",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "58:35.839",
       "points": "27"
@@ -8213,7 +8213,7 @@
      },
      {
       "pos": "6",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+13.828s",
       "points": "3"
@@ -8487,7 +8487,7 @@
      },
      {
       "pos": "22",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "DNF",
       "points": "2"
@@ -8551,7 +8551,7 @@
      },
      {
       "pos": "8",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+24.194s",
       "points": "1"
@@ -8755,7 +8755,7 @@
      },
      {
       "pos": "14",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+3 laps",
       "points": "0"
@@ -8861,7 +8861,7 @@
      },
      {
       "pos": "7",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+9.718s",
       "points": "2"
@@ -8988,7 +8988,7 @@
      },
      {
       "pos": "3",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+2.040s",
       "points": "16"
@@ -9199,7 +9199,7 @@
      },
      {
       "pos": "10",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+8.813s",
       "points": "0"
@@ -9305,7 +9305,7 @@
      },
      {
       "pos": "2",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+1.669s",
       "points": "18"
@@ -9530,7 +9530,7 @@
      },
      {
       "pos": "11",
-      "name": "Rafael C\u00e2mara",
+      "name": "Rafael Camara",
       "team": "Invicta Racing",
       "time": "+9.548s",
       "points": "0"
